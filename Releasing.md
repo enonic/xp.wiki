@@ -14,4 +14,11 @@ Go trough the following procedures to release Enonic XP:
 1. Commit the changes with next snapshot message (`git commit -m "Updated to next snapshot version"`)
 1. Push the changes (with tags) to github (`git push origin master --tags`)
 
+# After release
+
+When the release is done, we have to update the following:
+
+1. Update the documentation in [xp-doc](https://github.com/enonic/xp-doc). Please consult the release document there.
+1. Update our web-pages so that it points to the current release.
+1. Write a release notification on our public boards.
 
