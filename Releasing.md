@@ -1,3 +1,7 @@
+# Before release
+
+Please consult our ISO documentation about the procedures.
+
 # Releasing
 
 Go trough the following procedures to release Enonic XP: 
