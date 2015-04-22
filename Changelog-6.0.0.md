@@ -6,7 +6,7 @@
 
 ### Changed
 
-- N/A
+- Identify regions by name instead of position
 
 ### Fixed
 
