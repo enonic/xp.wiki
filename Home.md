@@ -14,4 +14,3 @@ This is the home of our public Enonic XP Wiki. It's used to keep documents to be
 - [[Changelog 5.1.0]]
 - [[Changelog 5.2.0]]
 - [[Changelog 6.0.0]]
-- [[Changelog Branches]]
