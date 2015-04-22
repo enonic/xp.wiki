@@ -72,6 +72,7 @@
 - Wrong validation of occurrences in ContentTypeFilter 
 - When opening a new content wizard panel, the form is created twice 
 - Prevent selecting stopped modules in the Site module selector
+- TinyMCE and HtmlArea input types mapped to wrong property-type
 
 ### Removed
 
