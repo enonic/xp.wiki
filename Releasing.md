@@ -1,6 +1,6 @@
 # Before release
 
-Please consult our ISO documentation about the procedures.
+Please consult our ISO documentation about the general procedures.
 
 # Releasing
 
