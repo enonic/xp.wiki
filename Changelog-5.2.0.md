@@ -7,6 +7,7 @@
 ### Changed
 
 - Improved detection of media type for uploaded content.
+- Image selector in the Content Wizard will not render images until it's expanded for the first time
 
 ### Fixed
 
