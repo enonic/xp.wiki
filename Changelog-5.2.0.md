@@ -11,6 +11,7 @@
 ### Fixed
 
 - Script - Object export does not work the same as module.export
+- TinyMCE editor didn't show glowing effect upon getting focus
 
 ### Removed
 
