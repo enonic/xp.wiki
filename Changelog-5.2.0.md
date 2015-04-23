@@ -6,7 +6,7 @@
 
 ### Changed
 
-- N/A
+- Improved detection of media type for uploaded content.
 
 ### Fixed
 
