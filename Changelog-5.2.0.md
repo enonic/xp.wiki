@@ -13,6 +13,7 @@
 
 - Script - Object export does not work the same as module.export.
 - TinyMCE editor didn't show glowing effect upon getting focus.
+- Set default value to "true" for allow-child-content in content-type.xml 
 
 ### Removed
 
