@@ -10,7 +10,7 @@
 
 ### Fixed
 
-- N/A
+- Script - Object export does not work the same as module.export
 
 ### Removed
 
