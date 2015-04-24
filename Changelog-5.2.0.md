@@ -13,7 +13,9 @@
 
 - Script - Object export does not work the same as module.export.
 - TinyMCE editor didn't show glowing effect upon getting focus.
-- Set default value to "true" for allow-child-content in content-type.xml 
+- Set default value to "true" for allow-child-content in content-type.xml
+- When deleting a published content with children, the children are not marked for deletion
+- Deletion of published content will not delete the unpublished children
 
 ### Removed
 
