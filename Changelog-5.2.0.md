@@ -16,6 +16,7 @@
 - Set default value to "true" for allow-child-content in content-type.xml
 - When deleting a published content with children, the children are not marked for deletion
 - Deletion of published content will not delete the unpublished children
+- Reindex script usage is incorrect and optional values are not handled
 
 ### Removed
 
