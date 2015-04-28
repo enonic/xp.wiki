@@ -2,7 +2,7 @@
 
 ### Added
 
-- N/A
+- Support for deleting empty user stores
 
 ### Changed
 
