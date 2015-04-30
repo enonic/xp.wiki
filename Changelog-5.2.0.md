@@ -17,6 +17,7 @@
 - When deleting a published content with children, the children are not marked for deletion
 - The deletion of a published content will not delete the unpublished children
 - The reindexing script usage is incorrect and its optional values are not handled
+- Elasticsearch trying to reallocate shards if disk is more than 90% full.
 
 ### Removed
 
