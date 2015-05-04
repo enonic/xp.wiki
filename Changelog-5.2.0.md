@@ -5,6 +5,7 @@
 - Support for deleting empty user stores
 - Added alphabetic asc sorting to items shown in module detail view
 - Added logic for preserving image orientation for thumbnails
+- Added content property tree validation on create
 
 ### Changed
 
