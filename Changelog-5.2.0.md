@@ -26,7 +26,8 @@
 - The reindexing script usage is incorrect and its optional values are not handled
 - Elasticsearch trying to reallocate shards if disk is more than 90% full.
 - When user is in edit mode in TinyMCE editor and presses Cmd-S (Ctrl-S) this will trigger browser's native save feature
-- Content with required input of type 'DateTime' was not validated in content edit view even if all required values was populated
+- Content with required input of type 'DateTime' is not validated in content edit view even if all required values was populated
+- Its possible to publish content with input-type 'Time' even if required-contracts are not fulfilled.
 
 ### Removed
 
