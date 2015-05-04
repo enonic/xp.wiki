@@ -10,6 +10,7 @@
 
 - Improved detection of media type for uploaded content.
 - Image selector in the Content Wizard will not render images until it's expanded for the first time
+- 'Sort' button is now disabled by default for content types not allowing children (that has  allowChildContent=false)
 
 ### Fixed
 
