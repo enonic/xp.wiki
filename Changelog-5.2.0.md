@@ -12,16 +12,20 @@
 - Improved detection of media type for uploaded content.
 - Image selector in the Content Wizard will not render images until it's expanded for the first time
 - 'Sort' button is now disabled by default for content types not allowing children (that has  allowChildContent=false)
+- Styling of TinyMCE toolbar
+- TinyMCE toolbar is hidden when the editor is not in edit mode
+- When TinyMCE editor is being scrolled and the toolbar goes out of the view it gets detached from the editor so that the buttons are always accessible from the editor
 
 ### Fixed
 
 - Script - Object export does not work the same as module.export.
-- TinyMCE editor didn't show glowing effect upon getting focus.
+- Unlike other input fields TinyMCE editor doesn't show glowing effect upon getting focus.
 - Set default value to "true" for allow-child-content in content-type.xml
 - When deleting a published content with children, the children are not marked for deletion
 - The deletion of a published content will not delete the unpublished children
 - The reindexing script usage is incorrect and its optional values are not handled
 - Elasticsearch trying to reallocate shards if disk is more than 90% full.
+- When user is in edit mode in TinyMCE editor and presses Cmd-S (Ctrl-S) this will trigger browser's native save feature
 
 ### Removed
 
