@@ -29,6 +29,7 @@
 - Content with required input of type 'DateTime' is not validated in content edit view even if all required values was populated
 - It is possible to publish content with input-type 'Time' even if required-contracts are not fulfilled.
 - Preserve image orientation for thumbnails
+- The `uri` property was not set in the request parameter for controller.js handlers
 
 ### Removed
 
