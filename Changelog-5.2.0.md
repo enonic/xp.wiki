@@ -11,7 +11,7 @@
 
 - Improved detection of media type for uploaded content.
 - Image selector in the Content Wizard will not render images until it's expanded for the first time
-- 'Sort' button is now disabled by default for content types not allowing children (that has  allowChildContent=false)
+- Sort button is now disabled for content types not allowing children (allow-child-content=false)
 - Styling of TinyMCE toolbar
 - TinyMCE toolbar is hidden when the editor is not in edit mode
 - When TinyMCE editor is being scrolled and the toolbar goes out of the view it gets detached from the editor so that the buttons are always accessible from the editor
@@ -27,7 +27,7 @@
 - Elasticsearch trying to reallocate shards if disk is more than 90% full.
 - When user is in edit mode in TinyMCE editor and presses Cmd-S (Ctrl-S) this will trigger browser's native save feature
 - Content with required input of type 'DateTime' is not validated in content edit view even if all required values was populated
-- Its possible to publish content with input-type 'Time' even if required-contracts are not fulfilled.
+- It is possible to publish content with input-type 'Time' even if required-contracts are not fulfilled.
 
 ### Removed
 
