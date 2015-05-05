@@ -4,7 +4,6 @@
 
 - Support for deleting empty user stores
 - Added alphabetic asc sorting to items shown in module detail view
-- Added logic for preserving image orientation for thumbnails
 - Added validation that provided properties matches input-type on create and update content
 
 ### Changed
@@ -28,6 +27,7 @@
 - When user is in edit mode in TinyMCE editor and presses Cmd-S (Ctrl-S) this will trigger browser's native save feature
 - Content with required input of type 'DateTime' is not validated in content edit view even if all required values was populated
 - It is possible to publish content with input-type 'Time' even if required-contracts are not fulfilled.
+- Preserve image orientation for thumbnails
 
 ### Removed
 
