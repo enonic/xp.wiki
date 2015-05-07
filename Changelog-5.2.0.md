@@ -31,6 +31,7 @@
 - Preserve image orientation for thumbnails
 - The `uri` property was not set in the request parameter for controller.js handlers
 - Content not updated after removing images from ImageSelector fields
+- Not possible to collapse Roles folder in User Manager
 
 ### Removed
 
