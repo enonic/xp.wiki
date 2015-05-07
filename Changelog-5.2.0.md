@@ -5,6 +5,7 @@
 - Support for deleting empty user stores
 - Added alphabetic asc sorting to items shown in module detail view
 - Added validation that provided properties matches input-type on create and update content
+- Support for providing page contributions from a component controller `(Experimental)`
 
 ### Changed
 
@@ -32,6 +33,7 @@
 - The `uri` property was not set in the request parameter for controller.js handlers
 - Content not updated after removing images from ImageSelector fields
 - Not possible to collapse Roles folder in User Manager
+- Users and Groups folders can be selected for deletion in User Manager
 
 ### Removed
 
