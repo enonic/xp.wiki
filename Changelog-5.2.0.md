@@ -30,6 +30,7 @@
 - It is possible to publish content with input-type 'Time' even if required-contracts are not fulfilled.
 - Preserve image orientation for thumbnails
 - The `uri` property was not set in the request parameter for controller.js handlers
+- Content not updated after removing images from ImageSelector fields
 
 ### Removed
 
