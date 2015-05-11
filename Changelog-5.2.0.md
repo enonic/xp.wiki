@@ -34,7 +34,7 @@
 - Preserve image orientation for thumbnails.
 - The `uri` property was not set in the request parameter for controller.js handlers.
 - Content not updated after removing images from ImageSelector fields.
-- Not possible to collapse Roles folder in User Manager.
+- Not possible to collapse Roles folder in User Manager (XP-436).
 - Users and Groups folders can be selected for deletion in User Manager (XP-431).
 - Selecting a part fails on a page with default template.
 
