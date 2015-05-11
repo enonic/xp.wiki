@@ -6,9 +6,9 @@
 
 ### Changed
 
-- Portal - Identify regions by name instead of position
-- Portal - Create image url function signature changed by adding a scale parameter
-- Portal - Image url endpoint has been changed by adding a scale part
+- Portal - Identify regions by name instead of position. (XP-217)
+- Portal - Create image url function signature changed by adding a scale parameter. (XP-75)
+- Portal - Image url endpoint has been changed by adding a scale part. (XP-75)
 
 ### Fixed
 
