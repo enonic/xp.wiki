@@ -17,7 +17,7 @@
 - TinyMCE toolbar is hidden when the editor is not in edit mode.
 - When TinyMCE editor is being scrolled and the toolbar goes out of the view it gets detached from the editor so that the buttons are always accessible from the editor.
 - Improved consistency of Context Window cycle button.
-- Config element in input-type XML configuration is now optional.
+- Config element in input-type XML configuration is now optional (XP-359).
 
 ### Fixed
 
