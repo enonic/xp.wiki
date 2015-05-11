@@ -10,12 +10,12 @@
 
 ### Changed
 
-- Improved detection of media type for uploaded content.
+- Improved detection of media type for uploaded content (XP-339).
 - Image selector in the Content Wizard will not render images until it's expanded for the first time.
-- Sort button is now disabled for content types not allowing children (allow-child-content=false).
-- Styling of TinyMCE toolbar.
-- TinyMCE toolbar is hidden when the editor is not in edit mode.
-- When TinyMCE editor is being scrolled and the toolbar goes out of the view it gets detached from the editor so that the buttons are always accessible from the editor.
+- Sort button is now disabled for content types not allowing children (allow-child-content=false) (XP-412).
+- Styling of TinyMCE toolbar (XP-363).
+- TinyMCE toolbar is hidden when the editor is not in edit mode (XP-321).
+- When TinyMCE editor is being scrolled and the toolbar goes out of the view it gets detached from the editor so that the buttons are always accessible from the editor .
 - Improved consistency of Context Window cycle button.
 - Config element in input-type XML configuration is now optional (XP-359).
 
@@ -31,7 +31,7 @@
 - When user is in edit mode in TinyMCE editor and presses Cmd-S (Ctrl-S) this will trigger browser's native save feature.
 - Content with required input of type 'DateTime' is not validated in content edit view even if all required values was populated.
 - It is possible to publish content with input-type 'Time' even if required-contracts are not fulfilled.
-- Preserve image orientation for thumbnails.
+- Preserve image orientation for thumbnails (XP-352).
 - The `uri` property was not set in the request parameter for controller.js handlers.
 - Content not updated after removing images from ImageSelector fields.
 - Not possible to collapse Roles folder in User Manager (XP-436).
