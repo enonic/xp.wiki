@@ -2,39 +2,40 @@
 
 ### Added
 
-- Support for deleting empty user stores
-- Added alphabetic asc sorting to items shown in module detail view
-- Added validation that provided properties matches input-type on create and update content
-- Support for providing page contributions from a component controller `(Experimental)`
-- Added script command and Thymeleaf function portal.processHtml to process TinyMCE links
+- Support for deleting empty user stores.
+- Added alphabetic asc sorting to items shown in module detail view.
+- Added validation that provided properties matches input-type on create and update content.
+- Support for providing page contributions from a component controller `(Experimental)`.
+- Added script command and Thymeleaf function portal.processHtml to process TinyMCE links.
 
 ### Changed
 
 - Improved detection of media type for uploaded content.
-- Image selector in the Content Wizard will not render images until it's expanded for the first time
-- Sort button is now disabled for content types not allowing children (allow-child-content=false)
-- Styling of TinyMCE toolbar
-- TinyMCE toolbar is hidden when the editor is not in edit mode
-- When TinyMCE editor is being scrolled and the toolbar goes out of the view it gets detached from the editor so that the buttons are always accessible from the editor
-- Improved consistency of Context Window cycle button 
+- Image selector in the Content Wizard will not render images until it's expanded for the first time.
+- Sort button is now disabled for content types not allowing children (allow-child-content=false).
+- Styling of TinyMCE toolbar.
+- TinyMCE toolbar is hidden when the editor is not in edit mode.
+- When TinyMCE editor is being scrolled and the toolbar goes out of the view it gets detached from the editor so that the buttons are always accessible from the editor.
+- Improved consistency of Context Window cycle button.
+- Config element in input-type XML configuration is now optional.
 
 ### Fixed
 
 - Script - Object export does not work the same as module.export.
 - Unlike other input fields TinyMCE editor doesn't show glowing effect upon getting focus.
-- Set default value to "true" for allow-child-content in content-type.xml
-- When deleting a published content with children, the children are not marked for deletion
-- The deletion of a published content will not delete the unpublished children
-- The reindexing script usage is incorrect and its optional values are not handled
+- Set default value to "true" for allow-child-content in content-type.xml.
+- When deleting a published content with children, the children are not marked for deletion.
+- The deletion of a published content will not delete the unpublished children.
+- The reindexing script usage is incorrect and its optional values are not handled.
 - Elasticsearch trying to reallocate shards if disk is more than 90% full.
-- When user is in edit mode in TinyMCE editor and presses Cmd-S (Ctrl-S) this will trigger browser's native save feature
-- Content with required input of type 'DateTime' is not validated in content edit view even if all required values was populated
+- When user is in edit mode in TinyMCE editor and presses Cmd-S (Ctrl-S) this will trigger browser's native save feature.
+- Content with required input of type 'DateTime' is not validated in content edit view even if all required values was populated.
 - It is possible to publish content with input-type 'Time' even if required-contracts are not fulfilled.
-- Preserve image orientation for thumbnails
-- The `uri` property was not set in the request parameter for controller.js handlers
-- Content not updated after removing images from ImageSelector fields
-- Not possible to collapse Roles folder in User Manager
-- Users and Groups folders can be selected for deletion in User Manager
+- Preserve image orientation for thumbnails.
+- The `uri` property was not set in the request parameter for controller.js handlers.
+- Content not updated after removing images from ImageSelector fields.
+- Not possible to collapse Roles folder in User Manager.
+- Users and Groups folders can be selected for deletion in User Manager.
 
 ### Removed
 
