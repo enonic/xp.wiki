@@ -33,7 +33,7 @@
 - It is possible to publish content with input-type 'Time' even if required-contracts are not fulfilled (XP-451).
 - Preserve image orientation for thumbnails (XP-352).
 - The `uri` property was not set in the request parameter for controller.js handlers (XP-434).
-- Content not updated after removing images from ImageSelector fields.
+- Content not updated after removing images from ImageSelector fields (XP-456).
 - Not possible to collapse Roles folder in User Manager (XP-436).
 - Users and Groups folders can be selected for deletion in User Manager (XP-431).
 - Selecting a part fails on a page with default template (XP-432).
