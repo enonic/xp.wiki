@@ -29,14 +29,14 @@
 - The reindexing script usage is incorrect and its optional values are not handled (XP-374).
 - Elasticsearch trying to reallocate shards if disk is more than 90% full (XP-405).
 - When user is in edit mode in TinyMCE editor and presses Cmd-S (Ctrl-S) this will trigger browser's native save feature (XP-360).
-- Content with required input of type 'DateTime' is not validated in content edit view even if all required values was populated.
-- It is possible to publish content with input-type 'Time' even if required-contracts are not fulfilled.
+- Content with required input of type 'DateTime' is not validated in content edit view even if all required values was populated (XP-400).
+- It is possible to publish content with input-type 'Time' even if required-contracts are not fulfilled (XP-451).
 - Preserve image orientation for thumbnails (XP-352).
-- The `uri` property was not set in the request parameter for controller.js handlers.
+- The `uri` property was not set in the request parameter for controller.js handlers (XP-434).
 - Content not updated after removing images from ImageSelector fields.
 - Not possible to collapse Roles folder in User Manager (XP-436).
 - Users and Groups folders can be selected for deletion in User Manager (XP-431).
-- Selecting a part fails on a page with default template.
+- Selecting a part fails on a page with default template (XP-432).
 
 ### Removed
 
