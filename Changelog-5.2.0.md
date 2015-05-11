@@ -15,20 +15,20 @@
 - Sort button is now disabled for content types not allowing children (allow-child-content=false) (XP-412).
 - Styling of TinyMCE toolbar (XP-363).
 - TinyMCE toolbar is hidden when the editor is not in edit mode (XP-321).
-- When TinyMCE editor is being scrolled and the toolbar goes out of the view it gets detached from the editor so that the buttons are always accessible from the editor .
-- Improved consistency of Context Window cycle button.
+- When TinyMCE editor is being scrolled and the toolbar goes out of the view it gets detached from the editor so that the buttons are always accessible from the editor (XP-402).
+- Improved consistency of Context Window cycle button (XP-329).
 - Config element in input-type XML configuration is now optional (XP-359).
 
 ### Fixed
 
-- Script - Object export does not work the same as module.export.
-- Unlike other input fields TinyMCE editor doesn't show glowing effect upon getting focus.
-- Set default value to "true" for allow-child-content in content-type.xml.
-- When deleting a published content with children, the children are not marked for deletion.
-- The deletion of a published content will not delete the unpublished children.
-- The reindexing script usage is incorrect and its optional values are not handled.
-- Elasticsearch trying to reallocate shards if disk is more than 90% full.
-- When user is in edit mode in TinyMCE editor and presses Cmd-S (Ctrl-S) this will trigger browser's native save feature.
+- Script - Object export does not work the same as module.export (XP-377).
+- Unlike other input fields TinyMCE editor doesn't show glowing effect upon getting focus (XP-361).
+- Set default value to "true" for allow-child-content in content-type.xml (XP-387).
+- When deleting a published content with children, the children are not marked for deletion (XP-371).
+- The deletion of a published content will not delete the unpublished children (XP-395).
+- The reindexing script usage is incorrect and its optional values are not handled (XP-374).
+- Elasticsearch trying to reallocate shards if disk is more than 90% full (XP-405).
+- When user is in edit mode in TinyMCE editor and presses Cmd-S (Ctrl-S) this will trigger browser's native save feature (XP-360).
 - Content with required input of type 'DateTime' is not validated in content edit view even if all required values was populated.
 - It is possible to publish content with input-type 'Time' even if required-contracts are not fulfilled.
 - Preserve image orientation for thumbnails (XP-352).
