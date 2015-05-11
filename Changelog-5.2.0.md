@@ -11,7 +11,7 @@
 ### Changed
 
 - Improved detection of media type for uploaded content (XP-339).
-- Image selector in the Content Wizard will not render images until it's expanded for the first time.
+- Image selector in the Content Wizard will not render images until it's expanded for the first time (XP-56).
 - Sort button is now disabled for content types not allowing children (allow-child-content=false) (XP-412).
 - Styling of TinyMCE toolbar (XP-363).
 - TinyMCE toolbar is hidden when the editor is not in edit mode (XP-321).
