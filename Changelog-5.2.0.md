@@ -41,7 +41,7 @@
 - Selecting a part fails on a page with default template (XP-432).
 - Content Manager is not refreshed when adding a new content on an empty grid (XP-204).
 - Newly uploaded images are not removed from the content (XP-461).
-- Content and site is now available in a service controller if available (XP-278).
+- Content and site is not available in a service controller (XP-278).
 
 ### Removed
 
