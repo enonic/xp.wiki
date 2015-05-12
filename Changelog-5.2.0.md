@@ -8,7 +8,6 @@
 - Support for providing page contributions from a component controller `(Experimental)` (XP-300).
 - Added script command and Thymeleaf function portal.processHtml to process TinyMCE links (XP-437 & XP-462).
 - Added drag n' drop support directly on input type (XP-415).
-- Content and site is now available in a service controller if available (XP-278).
 
 ### Changed
 
@@ -42,6 +41,7 @@
 - Selecting a part fails on a page with default template (XP-432).
 - Content Manager is not refreshed when adding a new content on an empty grid (XP-204).
 - Newly uploaded images are not removed from the content (XP-461).
+- Content and site is now available in a service controller if available (XP-278).
 
 ### Removed
 
