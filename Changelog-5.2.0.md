@@ -37,6 +37,7 @@
 - Not possible to collapse Roles folder in User Manager (XP-436).
 - Users and Groups folders can be selected for deletion in User Manager (XP-431).
 - Selecting a part fails on a page with default template (XP-432).
+- Content Manager is not refreshed when adding a new content on an empty grid (XP-204).
 
 ### Removed
 
