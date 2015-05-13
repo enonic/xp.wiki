@@ -44,6 +44,7 @@
 - Newly uploaded images are not removed from the content (XP-461).
 - Content and site is not available in a service controller (XP-278).
 - HEAD request returns 405 (method not allowed) (XP-393).
+- Live Edit not working after unselecting page layout (XP-445).
 
 ### Removed
 
