@@ -9,6 +9,7 @@
 - Added script command and Thymeleaf function portal.processHtml to process TinyMCE links (XP-437 & XP-462).
 - Added drag n' drop support directly on input type (XP-415).
 - New "Insert/edit link" feature in TinyMCE that allows user to add a hyperlink to either internal or external content, trigger download of media files or initiate a new email message (XP-397).
+- Common form and form-item styles to form-common.less (XP-270)
 
 ### Changed
 
@@ -49,6 +50,7 @@
 - Required password not validated when creating a new user (XP-465).
 - Apply not working for inspect page in Live Edit (XP-450).
 - Spinner does not disappear when an image is loaded in ImageSelector (XP-392).
+- Css bugs for form and form-item displaying fixed. (XP-270)
 
 ### Removed
 
