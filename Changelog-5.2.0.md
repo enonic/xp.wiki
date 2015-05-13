@@ -45,6 +45,7 @@
 - Content and site is not available in a service controller (XP-278).
 - HEAD request returns 405 (method not allowed) (XP-393).
 - Live Edit not working after unselecting page layout (XP-445).
+- Fixed required password validation when creating a new user (XP-465).
 
 ### Removed
 
