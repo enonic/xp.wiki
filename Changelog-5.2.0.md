@@ -19,7 +19,7 @@
 - When TinyMCE editor is being scrolled and the toolbar goes out of the view it gets detached from the editor so that the buttons are always accessible from the editor (XP-402).
 - Improved consistency of Context Window cycle button (XP-329).
 - Config element in input-type XML configuration is now optional (XP-359).
-- Restore-tool now required admin-role
+- Restore-tool now requires admin-role (XP-453)
 
 ### Fixed
 
