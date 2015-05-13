@@ -48,6 +48,7 @@
 - Live Edit not working after unselecting page layout (XP-445).
 - Required password not validated when creating a new user (XP-465).
 - Apply not working for inspect page in Live Edit (XP-450).
+- Spinner does not disappear when an image is loaded in ImageSelector (XP-392).
 
 ### Removed
 
