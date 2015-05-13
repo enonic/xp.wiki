@@ -21,6 +21,7 @@
 - Improved consistency of Context Window cycle button (XP-329).
 - Config element in input-type XML configuration is now optional (XP-359).
 - Restore-tool now requires admin-role (XP-453)
+- DateTimePicker now tolerate changes in config (XP-328)
 
 ### Fixed
 
