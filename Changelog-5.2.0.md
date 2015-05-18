@@ -24,6 +24,8 @@
 - DateTimePicker now tolerate changes in config (XP-328).
 - Better caching of javascript per module (XP-486).
 - Changed validation message for a single mandatory field in the Content Wizard from "Min 1 occurrence required" to "This field is required" (XP-479).
+- Locked live edit page no longer has black mask with Unlock icon over it. Instead, when clicking locked live edit page user gets "Customize" option in the context menu which will unlock the page for editing (XP-446).
+- User can drag'n'drop new elements to locked live edit page which will automatically unlock it  (XP-446).
 
 ### Fixed
 
