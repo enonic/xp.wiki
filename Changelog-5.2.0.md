@@ -59,6 +59,7 @@
 - Internal request findLastNodeBeforeInsert does not take into account the parent node to look into (XP-506).
 - The previous manual sort is overridden by any new manual sort (XP-58).
 - Manual sort only works for the 10 first elements (XP-483).
+- Bad notification message appears when deleted content was published (XP-440)
 
 ### Removed
 
