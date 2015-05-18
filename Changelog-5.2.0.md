@@ -6,7 +6,7 @@
 - Added alphabetic asc sorting to items shown in module detail view (XP-413).
 - Added validation that provided properties matches input-type on create and update content (XP-343 & XP-441).
 - Support for providing page contributions from a component controller `(Experimental)` (XP-300).
-- Added script command and Thymeleaf function portal.processHtml to process TinyMCE links (XP-437 & XP-462).
+- Added script command and Thymeleaf function portal.processHtml to process TinyMCE links (XP-437, XP-462 & XP-501).
 - Added drag n' drop support directly on input type (XP-415).
 - New "Insert/edit link" feature in TinyMCE that allows user to add a hyperlink to either internal or external content, trigger download of media files or initiate a new email message (XP-397).
 
