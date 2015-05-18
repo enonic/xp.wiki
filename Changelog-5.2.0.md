@@ -52,6 +52,7 @@
 - Apply not working for inspect page in Live Edit (XP-450).
 - Spinner does not disappear when an image is loaded in ImageSelector (XP-392).
 - Css bug fixes for forms and form items (XP-270)
+- Content preview still visible when nothing selected in Content Manager (XP-342).
 
 ### Removed
 
