@@ -55,6 +55,7 @@
 - Spinner does not disappear when an image is loaded in ImageSelector (XP-392).
 - Css bug fixes for forms and form items (XP-270)
 - Content preview still visible when nothing selected in Content Manager (XP-342).
+- Internal request findLastNodeBeforeInsert does not take into account the parent node to look into (XP-506).
 
 ### Removed
 
