@@ -60,6 +60,7 @@
 - The previous manual sort is overridden by any new manual sort (XP-58).
 - Manual sort only works for the 10 first elements (XP-483).
 - Publishing deleted content gives id instead of name in notification message (XP-440)
+- Serving root in portal causes exception and http-response 500 (XP-466)
 
 ### Removed
 
