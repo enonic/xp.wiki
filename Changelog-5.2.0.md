@@ -29,6 +29,7 @@
 - Script command reorderChildren propose an additional parameter "childOrder" to execute an initial reordering (XP-58).
 - Improved error message in log for invalid XML files in modules (XP-566)
 - Use all the available width when editing images in Content Manager (XP-553)
+- Asset url's are now created on base url (XP-537)
 
 ### Fixed
 
