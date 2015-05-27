@@ -30,6 +30,7 @@
 - Improved error message in log for invalid XML files in modules (XP-566)
 - Use all the available width when editing images in Content Manager (XP-553)
 - Asset url's are now created on base url (XP-537)
+- InputValidation traverse form-items instead of properties (XP-508)
 
 ### Fixed
 
@@ -66,7 +67,6 @@
 - Serving root in portal causes exception and http-response 500 (XP-466)
 - Search in Tag input type was case sensitive (XP-563)
 - When installing multiple modules on a site, asset urls are created with wrong module name (XP-559)
-- InputValidation traverse form-items instead of properties (XP-508)
 
 ### Removed
 
