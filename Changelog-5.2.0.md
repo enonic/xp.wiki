@@ -28,6 +28,7 @@
 - User can drag'n'drop new elements to locked live edit page which will automatically unlock it  (XP-446).
 - Script command reorderChildren propose an additional parameter "childOrder" to execute an initial reordering (XP-58).
 - Improved error message in log for invalid XML files in modules (XP-566)
+- Use all the available width when editing images in Content Manager (XP-553)
 
 ### Fixed
 
