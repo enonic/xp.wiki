@@ -66,6 +66,7 @@
 - Serving root in portal causes exception and http-response 500 (XP-466)
 - Search in Tag input type was case sensitive (XP-563)
 - When installing multiple modules on a site, asset urls are created with wrong module name (XP-559)
+- Site wizard, 'Logo component': button "Edit" does not work for Xeon module's logo (XP-344)
 
 ### Removed
 
