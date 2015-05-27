@@ -27,6 +27,7 @@
 - Locked live edit page no longer has black mask with Unlock icon over it. Instead, when clicking locked live edit page user gets "Customize" option in the context menu which will unlock the page for editing (XP-446).
 - User can drag'n'drop new elements to locked live edit page which will automatically unlock it  (XP-446).
 - Script command reorderChildren propose an additional parameter "childOrder" to execute an initial reordering (XP-58).
+- Improved error message in log for invalid XML files in modules (XP-566).
 
 ### Fixed
 
