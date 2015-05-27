@@ -4,7 +4,7 @@
 
 - Support for deleting empty user stores (XP-9).
 - Added alphabetic asc sorting to items shown in module detail view (XP-413).
-- Added validation that provided properties matches input-type on create and update content (XP-343, XP-441, XP-442, XP-459 & XP-508).
+- Added validation that provided properties matches input-type on create and update content (XP-343, XP-441, XP-442, XP-444, XP-459 & XP-508).
 - Support for providing page contributions from a component controller `(Experimental)` (XP-300).
 - Added script command and Thymeleaf function portal.processHtml to process TinyMCE links (XP-437, XP-462 & XP-501).
 - Added drag and drop support for ImageSelector input type (XP-415).
