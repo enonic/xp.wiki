@@ -30,6 +30,7 @@
 - Improved error message in log for invalid XML files in modules (XP-566)
 - Use all the available width when editing images in Content Manager (XP-553)
 - Asset url's are now created on base url (XP-537)
+- Performance improvements while opening content wizard (XP-311)
 
 ### Fixed
 
