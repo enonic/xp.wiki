@@ -68,6 +68,7 @@
 - When installing multiple modules on a site, asset urls are created with wrong module name (XP-559)
 - Site wizard, 'Logo component': button "Edit" does not work for Xeon module's logo (XP-344)
 - HTML-area values from exports done in 5.0.0 are not decoded correctly when imported.
+- When selecting other content in Content manager same event is triggered 2 times and duplicate request is sent (XP-319)
 
 ### Removed
 
