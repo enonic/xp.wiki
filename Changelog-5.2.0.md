@@ -32,6 +32,7 @@
 - Use all the available width when editing images in Content Manager (XP-553)
 - Asset url's are now created on base url (XP-537)
 - Performance improvements while opening content wizard (XP-311)
+- Styling of remove button in tabs (XP-480)
 
 ### Fixed
 
