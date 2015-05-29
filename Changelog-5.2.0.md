@@ -72,6 +72,7 @@
 - Site wizard, 'Logo component': button "Edit" does not work for Xeon module's logo (XP-344)
 - HTML-area values from exports done in 5.0.0 are not decoded correctly when imported (XP-391)
 - When selecting other content in Content manager same event is triggered 2 times and duplicate request is sent (XP-319)
+- After dragging the first component into a "locked" page in Live Edit, the component is not selected (XP-590)
 
 ### Removed
 
