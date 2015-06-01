@@ -21,7 +21,7 @@
 - When TinyMCE editor is being scrolled and the toolbar goes out of the view it gets detached from the editor so that the buttons are always accessible from the editor (XP-402).
 - Improved consistency of Context Window cycle button (XP-329).
 - Config element in input-type XML configuration is now optional (XP-359).
-- Restore-tool now requires admin-role (XP-453).
+- Tools now requires admin-role (XP-453) (XP-612).
 - DateTimePicker now tolerate changes in config (XP-328).
 - Better caching of javascript per module (XP-486).
 - Changed validation message for a single mandatory field in the Content Wizard from "Min 1 occurrence required" to "This field is required" (XP-479).
