@@ -76,6 +76,7 @@
 - When selecting other content in Content manager same event is triggered 2 times and duplicate request is sent (XP-319)
 - After dragging the first component into a "locked" page in Live Edit, the component is not selected (XP-590)
 - Same requests are sent multiple times when refreshing page (XP-337)
+- Status data in Content Grid changed to display in full (XP-529)
 - Tiny MCE, Content Wizard page: button 'Add' does not work, when 'mce-toolbar' showed in the text area (XP-478)
 - TinyMCE - set focus inside editor after adding a new instance (XP-509)
 
