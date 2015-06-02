@@ -16,7 +16,7 @@
 
 ### Removed
 
-- N/A
+- Admin - Removed install/uninstall/update a module from UI. (XP-624)
 
 ### Deprecated
 
