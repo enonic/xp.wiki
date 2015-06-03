@@ -37,6 +37,7 @@
 - Styling of remove button in tabs (XP-480)
 - Use display name for content notification messages in Content Manager (XP-528)
 - Live Edit - Adjustments to context window styling (XP-636)
+- Content window uses dropdown for parts and layouts instead of combobox (XP-549)
 
 ### Fixed
 
