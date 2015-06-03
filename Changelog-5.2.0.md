@@ -83,6 +83,7 @@
 - Missing message when no matching items found in Single Selector drop-down (XP-325)
 - Empty part placeholder in Live Edit not working properly (XP-520)
 - Automatic listing of tags when the user is not typing in Tag input type (XP-145)
+- Not possible to change layout and parts directly from context window in Live Edit (XP-549)
 
 ### Removed
 
