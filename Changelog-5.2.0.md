@@ -88,6 +88,7 @@
 - Not possible to change layout and parts directly from context window in Live Edit (XP-549)
 - TinyMCE - strange behaviour when adding a new editor or changing its sequence (XP-579)
 - When changing page templates in Live Edit the new page should be reset (XP-611)
+- Live Edit - Buggy behaviour when toggling page templates (XP-591)
 
 ### Removed
 
