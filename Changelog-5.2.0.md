@@ -10,6 +10,7 @@
 - Added drag and drop support for ImageSelector input type (XP-415).
 - New "Insert/edit link" feature in TinyMCE that allows user to add a hyperlink to either internal or external content, trigger download of media files or initiate a new email message (XP-397, XP-448).
 - Support for localization `(Experimental)` (XP-380)
+- NewContentDialogue - Add panel that helps user select content type (XP-475)
 
 ### Changed
 
