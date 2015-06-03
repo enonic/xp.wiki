@@ -81,6 +81,7 @@
 - TinyMCE - set focus inside editor after adding a new instance (XP-509)
 - Missing message when no matching items found in Single Selector drop-down (XP-325)
 - Empty part placeholder in Live Edit not working properly (XP-520)
+- Automatic listing of tags when the user is not typing in Tag input type (XP-145)
 
 ### Removed
 
