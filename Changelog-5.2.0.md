@@ -80,6 +80,7 @@
 - Tiny MCE, Content Wizard page: button 'Add' does not work, when 'mce-toolbar' showed in the text area (XP-478)
 - TinyMCE - set focus inside editor after adding a new instance (XP-509)
 - Missing message when no matching items found in Single Selector drop-down (XP-325)
+- Empty part placeholder in Live Edit not working properly (XP-520)
 
 ### Removed
 
