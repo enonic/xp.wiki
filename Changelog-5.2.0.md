@@ -79,6 +79,7 @@
 - Status data in Content Grid changed to display in full (XP-529)
 - Tiny MCE, Content Wizard page: button 'Add' does not work, when 'mce-toolbar' showed in the text area (XP-478)
 - TinyMCE - set focus inside editor after adding a new instance (XP-509)
+- Missing message when no matching items found in Single Selector drop-down (XP-325)
 
 ### Removed
 
