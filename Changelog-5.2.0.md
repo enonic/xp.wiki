@@ -36,6 +36,7 @@
 - Performance improvements while opening content wizard (XP-311)
 - Styling of remove button in tabs (XP-480)
 - Use display name for content notification messages in Content Manager (XP-528)
+- Live Edit - Adjustments to context window styling (XP-636)
 
 ### Fixed
 
