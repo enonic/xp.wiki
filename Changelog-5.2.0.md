@@ -88,6 +88,7 @@
 - TinyMCE - strange behaviour when adding a new editor or changing its sequence (XP-579)
 - When changing page templates in Live Edit the new page should be reset (XP-611)
 - Live Edit - Buggy behaviour when toggling page templates (XP-591)
+- Content Wizard - Design broken for formItemSets (XP-552)
 
 ### Removed
 
