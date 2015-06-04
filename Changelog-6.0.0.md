@@ -9,7 +9,8 @@
 - Portal - Identify regions by name instead of position. (XP-217)
 - Portal - Create image url function signature changed by adding a scale parameter. (XP-75)
 - Portal - Image url endpoint has been changed by adding a scale part. (XP-75)
--        - File module.xml renamed to site.xml (XP-655)
+- File module.xml renamed to site.xml (XP-655)
+- Removed cms folder in modules (XP-668)
 
 ### Fixed
 
