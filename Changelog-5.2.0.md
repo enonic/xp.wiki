@@ -90,6 +90,7 @@
 - When changing page templates in Live Edit the new page should be reset (XP-611)
 - Live Edit - Buggy behaviour when toggling page templates (XP-591)
 - Content Wizard - Design broken for formItemSets (XP-552)
+- Filtering on name containing dash in search filter key didn't return expected results (XP-606)
 
 ### Removed
 
