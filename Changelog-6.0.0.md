@@ -10,6 +10,7 @@
 - Portal - Create image url function signature changed by adding a scale parameter. (XP-75)
 - Portal - Image url endpoint has been changed by adding a scale part. (XP-75)
 - File module.xml renamed to site.xml (XP-655)
+- Format modification of site.xml (XP-660)
 - Removed cms folder in modules (XP-668)
 
 ### Fixed
