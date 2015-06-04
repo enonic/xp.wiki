@@ -91,6 +91,8 @@
 - Live Edit - Buggy behaviour when toggling page templates (XP-591)
 - Content Wizard - Design broken for formItemSets (XP-552)
 - Filtering on name containing dash in search filter key didn't return expected results (XP-606)
+- Reset button not working for a page in Live Edit (XP-519)
+- Link editor buttons not working in Live Edit text component (XP-578)
 
 ### Removed
 
