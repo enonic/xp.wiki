@@ -93,6 +93,7 @@
 - Filtering on name containing dash in search filter key didn't return expected results (XP-606)
 - Reset button not working for a page in Live Edit (XP-519)
 - Link editor buttons not working in Live Edit text component (XP-578)
+- Need to press "Customize" twice in Live Edit (XP-671)
 
 ### Removed
 
