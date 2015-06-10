@@ -2,8 +2,8 @@
 
 ### Added
 
-- Creation of SiteDescriptor containing the form and meta steps (XP-650)
-- Creation of SiteService and SiteServiceImpl with the method getDescriptor (XP-664)
+- Creation of SiteDescriptor containing the site form and meta steps (XP-650)
+- Creation of SiteService and SiteServiceImpl to retrieve SiteDescriptor (XP-664)
 
 ### Changed
 
