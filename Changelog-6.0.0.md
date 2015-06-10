@@ -12,6 +12,7 @@
 - File module.xml renamed to site.xml (XP-655)
 - Format modification of site.xml (XP-660)
 - Removed cms folder in modules (XP-668)
+- Meta steps and config are now contained in SiteDescriptor instead of Module (XP-665)
 
 ### Fixed
 
