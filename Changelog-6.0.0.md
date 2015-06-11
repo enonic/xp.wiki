@@ -4,6 +4,7 @@
 
 - Creation of SiteDescriptor containing the site form and meta steps (XP-650)
 - Creation of SiteService and SiteServiceImpl to retrieve SiteDescriptor (XP-664)
+- Added sorting to the Content Selector input type (XP-709)
 
 ### Changed
 
