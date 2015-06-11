@@ -14,6 +14,7 @@
 - Format modification of site.xml (XP-660)
 - Removed cms folder in modules (XP-668)
 - Site config and meta steps are contained in SiteDescriptor instead of Module (XP-665)
+- Enable sorting by clicking on "sort icon" in grid (XP-718)
 
 ### Fixed
 
