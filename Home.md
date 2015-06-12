@@ -3,7 +3,7 @@ This is the home of our public Enonic XP Wiki. It's used to keep documents to be
 ## Q/A guides
 
 * [[Releasing Enonic XP|Releasing]]
-* [[Reviewing Guide|Reviewing]]
+* [[Code Review Guide|Review Guide]]
 
 ## Released versions
 
