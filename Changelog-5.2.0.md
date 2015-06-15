@@ -96,6 +96,8 @@
 - Link editor buttons not working in Live Edit text component (XP-578)
 - Need to press "Customize" twice in Live Edit (XP-671)
 - Styling problem for selected empty components in Live Edit (XP-587)
+- Selecting layout sometimes does not show context window in Live Edit (XP-638)
+- Emptying components causes visual error in Live Edit (XP-609)
 
 ### Removed
 
