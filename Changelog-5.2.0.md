@@ -95,6 +95,7 @@
 - Reset button not working for a page in Live Edit (XP-519)
 - Link editor buttons not working in Live Edit text component (XP-578)
 - Need to press "Customize" twice in Live Edit (XP-671)
+- Styling problem for selected empty components in Live Edit (XP-587)
 
 ### Removed
 
