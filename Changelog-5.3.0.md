@@ -9,7 +9,7 @@
 ### Changed
 
 - All 'tools' commands have been rewritten in Java and moved to 'toolbox'.  This makes all the commands work on Windows as well. (XP-911, XP-912, XP-913, XP-915, XP-916, XP-917, XP-918)
-- Exports uses names instead of file-paths. (XP-947)
+- Exports and imports uses names instead of file-paths. (XP-947)
 
 ### Fixed
 
