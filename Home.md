@@ -14,4 +14,5 @@ This is the home of our public Enonic XP Wiki. It's used to keep documents to be
 
 ## Unreleased versions (and branches)
 
+- [[Changelog 5.3.0]]
 - [[Changelog 6.0.0]]
