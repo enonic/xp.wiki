@@ -10,7 +10,7 @@
 
 ### Fixed
 
-- N/A
+- `isNull` for number works in export (XP-901)
 
 ### Removed
 
