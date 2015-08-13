@@ -4,10 +4,6 @@
 
 - Make dump display all branches dumped, not only for the "system-repo" (XP-1058)
 
-### Changed
-
-- Rename ImportNodeParams2 to ImportNodeParams (XP-1065)
-
 ### Fixed
 
 - Snapshot commands fails on Windows with path issues (XP-1038)
