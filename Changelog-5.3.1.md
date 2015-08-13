@@ -4,6 +4,10 @@
 
 - Make dump display all branches dumped, not only for the "system-repo" (XP-1058)
 
+### Changed
+
+- Rename ImportNodeParams2 to ImportNodeParams (XP-1065)
+
 ### Fixed
 
 - Term aggregations allows terms with document count of zero. (XP-1241)
