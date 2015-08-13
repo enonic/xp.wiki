@@ -10,7 +10,7 @@
 
 ### Fixed
 
-- Term aggregations allows terms with document count of zero. (XP-1241)
 - Snapshot commands fails on Windows with path issues (XP-1038)
 - Exporting from 5.3.0 has timestamp issues (XP-1057)
+- Term aggregations allows terms with document count of zero. (XP-1241)
 
