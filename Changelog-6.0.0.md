@@ -16,10 +16,6 @@
 - Portal - Image url endpoint has been changed by adding a scale part. (XP-75)
 - Portal - Identify regions by name instead of position. (XP-217)
 - XML Schema - "component" suffix removed from part, page, layout and image.  form-item-set renamed to item-set.  (XP-628)
-- File module.xml renamed to site.xml (XP-655)
-- Format modification of site.xml (XP-660)
-- Site config and meta steps are contained in SiteDescriptor instead of Module (XP-665)
-- Removed cms folder in modules (XP-668)
 - Enable sorting by clicking on "sort icon" in grid (XP-718)
 
 ### Fixed
