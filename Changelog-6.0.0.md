@@ -9,6 +9,8 @@
 - Upgrade scripts for 6.0 (XP-645)
 - SiteService, SiteDescriptor and several other site features to replace Module functionality. (XP-647)
 - Added sorting to the Content Selector input type (XP-709)
+- Transparent image placeholder in image editor to avoid "jumping effect" when loading big images (XP-795)
+- Toolbar in image editor (XP-866)
 
 ### Changed
 
@@ -21,6 +23,7 @@
 - Use named exports and dumps instead of file path (XP-947)
 - Toolbox commands replaced by old shell tools (XP-910)
 - Order of wizard action buttons changed (XP-957)
+- Validation message for mandatory fields changed from "Max 1 occurence allowed" to "This field is required" (XP-825)
 
 ### Fixed
 
@@ -36,6 +39,9 @@
 - Remove module.name from script globals (replaced by app.name) (XP-1286)
 - Clean parameter for launcher removed. Everything is cleaned startup. (XP-1272)
 - Remove execute(..) method in javascript. Replaced by other methods. (XP-894)
+- Upload button in image uploader is visible through date picker (XP-779)
+- Grey bar displayed over image thumbnails in Content-types (XP-780)
+- Context menu in Live Edit now closes whenever a new component is added (XP-826)
 
 ### Deprecated
 
