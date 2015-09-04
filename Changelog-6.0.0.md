@@ -17,18 +17,23 @@
 - Portal - Identify regions by name instead of position. (XP-217)
 - XML Schema - "component" suffix removed from part, page, layout and image.  form-item-set renamed to item-set.  (XP-628)
 - Enable sorting by clicking on "sort icon" in grid (XP-718)
+- Input type configuration changed for extensibility (see docs) (XP-1283)
+- Use named exports and dumps instead of file path (XP-947)
 
 ### Fixed
 
 - Logging of arrays in controllers not working (XP-1366)
 - Comma not allowed in content name (XP-1314)
 - Shoud encode path in URL functions (XP-1345)
+- NullPointerException when delete-snapshots with only before parameter (XP-946)
 
 ### Removed
 
 - Admin - Removed install/uninstall/update a module from UI. (XP-624)
 - Removed unnecessary Component interface (com.enonic.xp.rendering.Component). Implemented Renderable directly instead. (XP-692)
 - Remove module.name from script globals (replaced by app.name) (XP-1286)
+- Clean parameter for launcher removed. Everything is cleaned startup. (XP-1272)
+- Remove execute(..) method in javascript. Replaced by other methods. (XP-894)
 
 ### Deprecated
 
