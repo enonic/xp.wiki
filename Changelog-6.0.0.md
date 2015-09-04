@@ -20,7 +20,7 @@
 
 ### Fixed
 
-- N/A
+- Logging of arrays in controllers not working (XP-1366)
 
 ### Removed
 
