@@ -46,6 +46,7 @@
 - Transparency background displaying fixed for Image Editor (XP-1375)
 - All tabs blocked in inline editing mode of Image Editor (XP-1376)
 - Invalid child order of duplicated content when manually sorted (XP-1312)
+- TreeGrid toolbar buttons displayed wrong available content numbers (XP-1301)
 
 ### Removed
 
