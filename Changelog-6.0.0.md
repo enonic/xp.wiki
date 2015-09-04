@@ -27,6 +27,7 @@
 - Changed display name field to use dynamic width in wizards (XP-1363) 
 - Validation message for mandatory fields changed from "Max 1 occurence allowed" to "This field is required" (XP-825)
 - Removed quotes around number of published items in the notification message after publishing several items (XP-1278)
+- Show compact and non-collapsible site config section in Content Wizard if selected application doesn't have controls in site config (XP-1364)
 
 ### Fixed
 
@@ -39,6 +40,7 @@
 - Context menu in Live Edit now closes whenever a new component is added (XP-826)
 - Content selector in part config in Live Edit creates duplicate content (XP-882)
 - More vivid styling of bold text in HTML Area (XP-1335)
+- When a block of text is selected in HTML Area to convert into a link, hide "Text" field in the "Add link" dialog (XP-1367)
 
 ### Removed
 
