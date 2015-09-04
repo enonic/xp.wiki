@@ -31,6 +31,10 @@
 - Comma not allowed in content name (XP-1314)
 - Shoud encode path in URL functions (XP-1345)
 - NullPointerException when delete-snapshots with only before parameter (XP-946)
+- Upload button in image uploader is visible through date picker (XP-779)
+- Grey bar displayed over image thumbnails in Content-types (XP-780)
+- Context menu in Live Edit now closes whenever a new component is added (XP-826)
+- Content selector in part config in Live Edit creates duplicate content (XP-882)
 
 ### Removed
 
