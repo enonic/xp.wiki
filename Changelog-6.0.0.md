@@ -20,6 +20,7 @@
 - Input type configuration changed for extensibility (see docs) (XP-1283)
 - Use named exports and dumps instead of file path (XP-947)
 - Toolbox commands replaced by old shell tools (XP-910)
+- Order of wizard action buttons changed (XP-957)
 
 ### Fixed
 
