@@ -29,6 +29,7 @@
 - Removed quotes around number of published items in the notification message after publishing several items (XP-1278)
 - Show compact and non-collapsible site config section in Content Wizard if selected application doesn't have controls in site config (XP-1364)
 - Merge formParams into params for JavaScript (XP-1479)
+- Media name autogeneration simplified (XP-1344)
 
 ### Fixed
 
