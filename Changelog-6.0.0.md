@@ -21,6 +21,8 @@
 ### Fixed
 
 - Logging of arrays in controllers not working (XP-1366)
+- Comma not allowed in content name (XP-1314)
+- Shoud encode path in URL functions (XP-1345)
 
 ### Removed
 
