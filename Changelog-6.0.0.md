@@ -41,6 +41,7 @@
 - Content selector in part config in Live Edit creates duplicate content (XP-882)
 - More vivid styling of bold text in HTML Area (XP-1335)
 - When a block of text is selected in HTML Area to convert into a link, hide "Text" field in the "Add link" dialog (XP-1367)
+- Transparency background displaying fixed for Image Editor (XP-1375)
 
 ### Removed
 
