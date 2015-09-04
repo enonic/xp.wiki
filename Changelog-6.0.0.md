@@ -57,6 +57,7 @@
 - Clean parameter for launcher removed. Everything is cleaned startup. (XP-1272)
 - Remove execute(..) method in javascript. Replaced by other methods. (XP-894)
 - Removed 'data-portal-component-type' attribute for regions to make Live Edit work with a single 'data-portal-region' attribute (XP-1352)
+- 'Duplicate' button in User App removed (XP-1009)
 
 
 ### Deprecated
