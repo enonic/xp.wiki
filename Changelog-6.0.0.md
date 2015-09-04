@@ -28,6 +28,7 @@
 
 - Admin - Removed install/uninstall/update a module from UI. (XP-624)
 - Removed unnecessary Component interface (com.enonic.xp.rendering.Component). Implemented Renderable directly instead. (XP-692)
+- Remove module.name from script globals (replaced by app.name) (XP-1286)
 
 ### Deprecated
 
