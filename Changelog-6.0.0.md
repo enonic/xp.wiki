@@ -25,6 +25,7 @@
 - Reordered toolbar buttons to be consistent across content manager app (XP-957)
 - Changed display name field to use dynamic width in wizards (XP-1363) 
 - Validation message for mandatory fields changed from "Max 1 occurence allowed" to "This field is required" (XP-825)
+-  Removed 'data-portal-component-type' attribute for regions to make Live Edit work with a single 'data-portal-region' attribute (XP-1352)
 
 ### Fixed
 
