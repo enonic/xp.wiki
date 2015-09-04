@@ -14,6 +14,7 @@
 - Support of anchors in HTML Area (XP-873)
 - Image Selector can be created from page.xml config (XP-1029)
 - Ability to scroll Content Selector items in Context Window (XP-925)
+- Search query implemented for Module resource (XP-929)
 
 ### Changed
 
