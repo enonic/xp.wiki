@@ -45,6 +45,7 @@
 - When a block of text is selected in HTML Area to convert into a link, hide "Text" field in the "Add link" dialog (XP-1367)
 - Transparency background displaying fixed for Image Editor (XP-1375)
 - All tabs blocked in inline editing mode of Image Editor (XP-1376)
+- Invalid child order of duplicated content when manually sorted (XP-1312)
 
 ### Removed
 
