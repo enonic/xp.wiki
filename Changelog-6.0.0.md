@@ -12,6 +12,7 @@
 - Transparent image placeholder in image editor to avoid "jumping effect" when loading big images (XP-795)
 - Toolbar in image editor (XP-866)
 - Support of anchors in HTML Area (XP-873)
+- Image Selector can be created from page.xml config (XP-1029)
 
 ### Changed
 
