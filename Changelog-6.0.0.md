@@ -19,6 +19,7 @@
 - Enable sorting by clicking on "sort icon" in grid (XP-718)
 - Input type configuration changed for extensibility (see docs) (XP-1283)
 - Use named exports and dumps instead of file path (XP-947)
+- Toolbox commands replaced by old shell tools (XP-910)
 
 ### Fixed
 
