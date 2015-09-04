@@ -11,6 +11,7 @@
 - Added sorting to the Content Selector input type (XP-709)
 - Transparent image placeholder in image editor to avoid "jumping effect" when loading big images (XP-795)
 - Toolbar in image editor (XP-866)
+- Support of anchors in HTML Area (XP-873)
 
 ### Changed
 
@@ -37,6 +38,7 @@
 - Grey bar displayed over image thumbnails in Content-types (XP-780)
 - Context menu in Live Edit now closes whenever a new component is added (XP-826)
 - Content selector in part config in Live Edit creates duplicate content (XP-882)
+- More vivid styling of bold text in HTML Area (XP-1335)
 
 ### Removed
 
