@@ -22,7 +22,8 @@
 - Input type configuration changed for extensibility (see docs) (XP-1283)
 - Use named exports and dumps instead of file path (XP-947)
 - Toolbox commands replaced by old shell tools (XP-910)
-- Order of wizard action buttons changed (XP-957)
+- Reordered toolbar buttons to be consistent across content manager app (XP-957)
+- Changed display name field to use dynamic width in wizards (XP-1363) 
 - Validation message for mandatory fields changed from "Max 1 occurence allowed" to "This field is required" (XP-825)
 
 ### Fixed
