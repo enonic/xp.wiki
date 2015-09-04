@@ -28,6 +28,7 @@
 - Validation message for mandatory fields changed from "Max 1 occurence allowed" to "This field is required" (XP-825)
 - Removed quotes around number of published items in the notification message after publishing several items (XP-1278)
 - Show compact and non-collapsible site config section in Content Wizard if selected application doesn't have controls in site config (XP-1364)
+- Merge formParams into params for JavaScript (XP-1479)
 
 ### Fixed
 
