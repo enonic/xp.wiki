@@ -25,7 +25,6 @@
 - Reordered toolbar buttons to be consistent across content manager app (XP-957)
 - Changed display name field to use dynamic width in wizards (XP-1363) 
 - Validation message for mandatory fields changed from "Max 1 occurence allowed" to "This field is required" (XP-825)
--  Removed 'data-portal-component-type' attribute for regions to make Live Edit work with a single 'data-portal-region' attribute (XP-1352)
 
 ### Fixed
 
@@ -45,9 +44,8 @@
 - Remove module.name from script globals (replaced by app.name) (XP-1286)
 - Clean parameter for launcher removed. Everything is cleaned startup. (XP-1272)
 - Remove execute(..) method in javascript. Replaced by other methods. (XP-894)
-- Upload button in image uploader is visible through date picker (XP-779)
-- Grey bar displayed over image thumbnails in Content-types (XP-780)
-- Context menu in Live Edit now closes whenever a new component is added (XP-826)
+- Removed 'data-portal-component-type' attribute for regions to make Live Edit work with a single 'data-portal-region' attribute (XP-1352)
+- Removed quotes around number of published items in the notification message after publishing several items (XP-1278)
 
 ### Deprecated
 
