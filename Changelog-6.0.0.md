@@ -56,6 +56,7 @@
 - Invalid child order of duplicated content when manually sorted (XP-1312)
 - TreeGrid toolbar buttons displayed wrong available content numbers (XP-1301)
 - Duplicated extension removed from image urls (XP-797)
+- Content types available are immediately updated when module changed in the ModuleConfigurator (XP-1010)
 
 ### Removed
 
