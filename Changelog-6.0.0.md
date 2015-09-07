@@ -58,6 +58,7 @@
 - TreeGrid toolbar buttons displayed wrong available content numbers (XP-1301)
 - Duplicated extension removed from image urls (XP-797)
 - Content types available are immediately updated when module changed in the ModuleConfigurator (XP-1010)
+- Restricted allowed file extensions for image uploader to 'jpg,jpeg,gif,png' (XP-864)
 
 ### Removed
 
