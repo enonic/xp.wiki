@@ -45,6 +45,7 @@
 - Portal - URL portal functions return a 400 error page if the URL is out of scope (outside of the virtual mapping). (XP-1221)
 - Portal - Removed "siteConfigs" from getSite portal function result. (XP-1280)
 - Context window state fixup - live edit context window now has two states which is reflected in toggle button's color. (XP-1104)
+- Renamed "SingleSelector" input type to "RadioButtons" input type. (XP-877)
 
 ### Fixed
 
