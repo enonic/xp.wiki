@@ -34,6 +34,7 @@
 - Merge formParams into params for JavaScript (XP-1479)
 - Media name autogeneration simplified (XP-1344)
 - Content Manager search view is hidden by default (XP-1186)
+- Numerical properties in XML export all have an optional attribute “isNull”. (XP-901)
 
 ### Fixed
 
