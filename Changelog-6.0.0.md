@@ -39,6 +39,7 @@
 - Renamed folder "cms" to "site" in modules/applications. (XP-1079)
 - Page and part descriptors (page.xml and part.xml) are optional. (XP-1061)
 - Admin - Renamed "Module-Manager" to "Applications". (XP-1003)
+- Portal - URL portal functions return a 400 error page if the URL is out of scope (outside of the virtual mapping). (XP-1221)
 
 ### Fixed
 
