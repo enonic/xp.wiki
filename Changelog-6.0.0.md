@@ -50,6 +50,7 @@
 - Portal - Renamed the attribute "uri" of the portal request received by controllers to "url". (XP-1294)
 - Remove install module in UI functionality. (XP-624)
 - Portal - Media properties "imageWidth", "imageHeight" and "bytesize" are now long and "bytesize" renamed to "byteSize". (XP-1386)
+- Admin - Input and results are cleared when closing and reopening the "Move" wizard dialog. (XP-651)
 
 ### Fixed
 
