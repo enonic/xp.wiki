@@ -38,6 +38,7 @@
 - Export - Numerical properties in XML export all have an optional attribute “isNull”. (XP-901)
 - Renamed folder "cms" to "site" in modules/applications. (XP-1079)
 - Page and part descriptors (page.xml and part.xml) are optional. (XP-1061)
+- Admin - Renamed "Module-Manager" to "Applications". (XP-1003)
 
 ### Fixed
 
