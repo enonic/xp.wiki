@@ -17,6 +17,7 @@
 - Search query implemented for Module resource (XP-929)
 - Toolbox - New toolbox function "init-app" to create an empty application. (XP-1064)
 - Portal - New portal function "getSiteConfig" to retrieve the site config for the current site and application. (XP-1279)
+- Portal - Portal request received by controllers has the new following attributes: protocol, host and path. (XP-1238)
 
 ### Changed
 
