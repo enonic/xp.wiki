@@ -46,6 +46,7 @@
 - Portal - Removed "siteConfigs" from getSite portal function result. (XP-1280)
 - Context window state fixup - live edit context window now has two states which is reflected in toggle button's color. (XP-1104)
 - Renamed "SingleSelector" input type to "RadioButtons" input type. (XP-877)
+- Wizard - Add backend support for maximizing input widget size - now it's possible to maximize input size via specifying attribute in it's config. (XP-900)
 
 ### Fixed
 
