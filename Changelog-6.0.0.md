@@ -51,6 +51,7 @@
 - Remove install module in UI functionality. (XP-624)
 - Portal - Media properties "imageWidth", "imageHeight" and "bytesize" are now long and "bytesize" renamed to "byteSize". (XP-1386)
 - Admin - Input and results are cleared when closing and reopening the "Move" wizard dialog. (XP-651)
+- "Move" requires DELETE permission on the current content and the CREATE permission on target parent and "Sort" requires CREATE permission on the current content. (XP-1391)
 
 ### Fixed
 
