@@ -15,6 +15,7 @@
 - Image Selector can be created from page.xml config (XP-1029)
 - Ability to scroll Content Selector items in Context Window (XP-925)
 - Search query implemented for Module resource (XP-929)
+- Toolbox - New toolbox function "init-app" to initialise an empty application. (XP-1064)
 
 ### Changed
 
@@ -34,7 +35,7 @@
 - Merge formParams into params for JavaScript (XP-1479)
 - Media name autogeneration simplified (XP-1344)
 - Content Manager search view is hidden by default (XP-1186)
-- Numerical properties in XML export all have an optional attribute “isNull”. (XP-901)
+- Export - Numerical properties in XML export all have an optional attribute “isNull”. (XP-901)
 - Renamed folder "cms" to "site" in modules/applications (XP-1079)
 
 ### Fixed
