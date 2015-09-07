@@ -76,6 +76,7 @@
 - Component View: keyboard navigation in the tree not working. (XP-1382)
 -  Content preview is not completely hidden in mobile mode (XP-1305)
 - Min/Max system versions of an application are retrieved from the header "X-System-Version". (XP-1319)
+- Focal points properties are set only for images. (XP-1320)
 
 ### Removed
 
