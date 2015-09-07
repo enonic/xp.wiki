@@ -18,6 +18,7 @@
 - Toolbox - New toolbox function "init-app" to create an empty application. (XP-1064)
 - Portal - New portal function "getSiteConfig" to retrieve the site config for the current site and application. (XP-1279)
 - Portal - Portal request received by controllers has the new following attributes: protocol, host, port and path. (XP-1238)
+- Portal - Portal URL functions have a new optional parameter: "type". (XP-1250)
 
 ### Changed
 
