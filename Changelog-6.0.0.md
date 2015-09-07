@@ -33,7 +33,6 @@
 - Show compact and non-collapsible site config section in Content Wizard if selected application doesn't have controls in site config (XP-1364)
 - Merge formParams into params for JavaScript (XP-1479)
 - Media name autogeneration simplified (XP-1344)
-- Content Selector Input Type - added sorting to the content selector input type when multiple items selected (XP-709)
 
 ### Fixed
 
