@@ -68,6 +68,12 @@
 - Duplicated extension removed from image urls (XP-797)
 - Content types available are immediately updated when module changed in the ModuleConfigurator (XP-1010)
 - Restricted allowed file extensions for image uploader to 'jpg,jpeg,gif,png' (XP-864)
+- Firefox specific bug: cursor disappears in the search input, when a long name typed (XP-1142)
+- ImageSelector error: when drag'n dropping "outside" of the blue area, upload cancels. (XP-1356)
+- ContentWizard: after adding a new page-template, it is impossible to select a type in the grid, using a checkbox. (XP-1334)
+- Live Edit: problems with detecting when to "fix"/pin the context panel. (XP-1396)
+- Component View: keyboard navigation in the tree not working. (XP-1382)
+-  Content preview is not completely hidden in mobile mode (XP-1305)
 
 ### Removed
 
