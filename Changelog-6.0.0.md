@@ -36,7 +36,8 @@
 - Media name autogeneration simplified (XP-1344)
 - Content Manager search view is hidden by default (XP-1186)
 - Export - Numerical properties in XML export all have an optional attribute “isNull”. (XP-901)
-- Renamed folder "cms" to "site" in modules/applications (XP-1079)
+- Renamed folder "cms" to "site" in modules/applications. (XP-1079)
+- Page and part descriptors (page.xml and part.xml) are optional. (XP-1061)
 
 ### Fixed
 
