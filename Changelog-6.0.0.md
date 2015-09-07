@@ -48,6 +48,7 @@
 - Renamed "SingleSelector" input type to "RadioButtons" input type. (XP-877)
 - Wizard - Add backend support for maximizing input widget size - now it's possible to maximize input size via specifying attribute in it's config. (XP-900)
 - Portal - Renamed the attribute "uri" of the portal request received by controllers to "url". (XP-1294)
+- Remove install module in UI functionality. (XP-624)
 
 ### Fixed
 
