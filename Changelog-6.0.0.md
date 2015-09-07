@@ -15,7 +15,8 @@
 - Image Selector can be created from page.xml config (XP-1029)
 - Ability to scroll Content Selector items in Context Window (XP-925)
 - Search query implemented for Module resource (XP-929)
-- Toolbox - New toolbox function "init-app" to initialise an empty application. (XP-1064)
+- Toolbox - New toolbox function "init-app" to create an empty application. (XP-1064)
+- Portal - New portal function "getSiteConfig" to retrieve the site config for the current site and application. (XP-1279)
 
 ### Changed
 
