@@ -81,6 +81,7 @@
 - Image byteSize property set on creation. (XP-1329)
 - Admin - Delete while displaying LiveEdit closes the Content Wizard panel and deletes the content. (XP-1333) (XP-561)
 - Optional radio buttons do not return error when saving content without a selected option. (XP-1370)
+- Admin - The buttons are disabled in the Content Browse panel if the user does not have the required permission. (XP-224)
 
 ### Removed
 
