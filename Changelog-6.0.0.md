@@ -87,6 +87,7 @@
 - Admin - The buttons are disabled in the Content Browse toolbar if the user does not have the required permission. (XP-224 & XP-1390)
 - Admin - The buttons are disabled in the Content Wizard toolbar if the user does not have the required permission. (XP-1393)
 - Square filter does not apply focal point correctly. (XP-1459)
+- Editing of non-image media content fails. (XP-1316)
 
 ### Removed
 
