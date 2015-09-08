@@ -19,6 +19,7 @@
 - Portal - New portal function "getSiteConfig" to retrieve the site config for the current site and application. (XP-1279)
 - Portal - Portal request received by controllers has the new following attributes: protocol, host, port and path. (XP-1238)
 - Portal - Portal URL functions have a new optional parameter: "type". (XP-1250)
+- Support for rendering content without page template. (XP-1107)
 
 ### Changed
 
@@ -85,7 +86,7 @@
 - Optional radio buttons do not return error when saving content without a selected option. (XP-1370)
 - Admin - The buttons are disabled in the Content Browse toolbar if the user does not have the required permission. (XP-224 & XP-1390)
 - Admin - The buttons are disabled in the Content Wizard toolbar if the user does not have the required permission. (XP-1393)
-- Square filter does not apply focal point correctly (XP-1459)
+- Square filter does not apply focal point correctly. (XP-1459)
 
 ### Removed
 
