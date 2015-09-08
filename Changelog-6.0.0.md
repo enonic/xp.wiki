@@ -85,6 +85,7 @@
 - Optional radio buttons do not return error when saving content without a selected option. (XP-1370)
 - Admin - The buttons are disabled in the Content Browse toolbar if the user does not have the required permission. (XP-224 & XP-1390)
 - Admin - The buttons are disabled in the Content Wizard toolbar if the user does not have the required permission. (XP-1393)
+- Square filter does not apply focal point correctly (XP-1459)
 
 ### Removed
 
