@@ -53,6 +53,11 @@
 - Portal - Media properties "imageWidth", "imageHeight" and "bytesize" are now long and "bytesize" renamed to "byteSize". (XP-1386)
 - Admin - Input and results are cleared when closing and reopening the "Move" wizard dialog. (XP-651)
 - "Move" requires DELETE permission on the current content and the CREATE permission on target parent and "Sort" requires CREATE permission on the current content. (XP-1391)
+- "date_range" aggregation name changed to "dateRange" (XP-1349)
+- "date_histogram" aggregation name changed to "dateHistogram" (XP-1349)
+- Content-API result elements "contents" renamed to "hits" (XP-1351)
+- Content manager search improved with regards to partial hits (XP-1185)
+- Content manager content-type facet now returns more entries, and hits are ordered by number of hits (XP-1247)
 
 ### Fixed
 
