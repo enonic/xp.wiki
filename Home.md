@@ -7,6 +7,7 @@ This is the home of our public Enonic XP Wiki. It's used to keep documents to be
 
 ## Released versions
 
+- [6.0.0](https://github.com/enonic/xp/releases/tag/v6.0.0) - 2015-09-08
 - [5.3.1](https://github.com/enonic/xp/releases/tag/v5.3.1) - 2015-08-13
 - [5.3.0](https://github.com/enonic/xp/releases/tag/v5.3.0) - 2015-07-07
 - [5.2.0](https://github.com/enonic/xp/releases/tag/v5.2.0) - 2015-06-15
@@ -16,5 +17,4 @@ This is the home of our public Enonic XP Wiki. It's used to keep documents to be
 
 ## Unreleased versions (and branches)
 
-- [[Changelog 6.0.0]]
 - [[Changelog 6.1.0]]
