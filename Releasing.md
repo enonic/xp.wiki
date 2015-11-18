@@ -22,8 +22,7 @@ Go trough the following procedures to release Enonic XP:
 
 1. Add release notes to the release tag in GitHub.
 1. Set the release-title to `Enonic XP X.X.X`
-1. Copy unreleased changelog from wiki markup to release tag and remove unused sections.
-1. Remove the unreleased changelog in wiki and update the versionlist on github wiki.
+1. Generate the changelog from GitHub using the {{generate-changelog}} command in the  "release-tools" project, and copy the resulting changelog file to the release tag.
 
 # After release
 
