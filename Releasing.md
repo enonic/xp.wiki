@@ -29,12 +29,14 @@ Milestone and release candidate releases can use a simplified procedure.
 1. Push the changes (with tags) to github (`git push origin master --tags`)
 
 # Update changelog for tag
+Add release notes to the release tag in GitHub.
 
-1. Add release notes to the release tag in GitHub.
-1. Set the release-title to `Enonic XP X.X.X`
-1. Generate the changelog from GitHub using the {{generate-changelog}} command in the  "release-tools" project, and copy the resulting changelog file to the release tag.
+1. Set the release-title to `Enonic XP <release version>`
+1. Generate the changelog from GitHub using the {{generate-changelog}} command in the "release-tools" project.
+1. Read through and verify that all entries should be there.
+1. Copy the resulting changelog file to the release tag.
 
-# After release
+# After production releases
 
 When the release is done, we have to update the following:
 
