@@ -7,6 +7,8 @@ This is the home of our public Enonic XP Wiki. It's used to keep documents to be
 
 ## Released versions
 
+- [6.3.1](https://github.com/enonic/xp/releases/tag/v6.3.1) - 2016-01-21
+- [6.3.0](https://github.com/enonic/xp/releases/tag/v6.3.0) - 2015-12-22
 - [6.2.1](https://github.com/enonic/xp/releases/tag/v6.2.1) - 2015-11-18
 - [6.2.0](https://github.com/enonic/xp/releases/tag/v6.2.0) - 2015-11-09
 - [6.1.0](https://github.com/enonic/xp/releases/tag/v6.1.0) - 2015-10-18
