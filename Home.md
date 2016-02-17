@@ -7,6 +7,8 @@ This is the home of our public Enonic XP Wiki. It's used to keep documents to be
 
 ## Released versions
 
+- [6.2.1](https://github.com/enonic/xp/releases/tag/v6.2.1) - 2015-11-18
+- [6.2.0](https://github.com/enonic/xp/releases/tag/v6.2.0) - 2015-11-09
 - [6.1.0](https://github.com/enonic/xp/releases/tag/v6.1.0) - 2015-10-18
 - [6.0.0](https://github.com/enonic/xp/releases/tag/v6.0.0) - 2015-09-08
 - [5.3.1](https://github.com/enonic/xp/releases/tag/v5.3.1) - 2015-08-13
@@ -16,6 +18,3 @@ This is the home of our public Enonic XP Wiki. It's used to keep documents to be
 - [5.0.1](https://github.com/enonic/xp/releases/tag/v5.0.1) - 2015-03-20
 - [5.0.0](https://github.com/enonic/xp/releases/tag/v5.0.0) - 2015-02-17
 
-## Unreleased versions (and branches)
-
-- [[Changelog 6.2.0]]
