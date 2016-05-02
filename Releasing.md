@@ -41,6 +41,5 @@ Add release notes to the release tag in GitHub.
 When the release is done, we have to update the following:
 
 1. Update the documentation in [xp-doc](https://github.com/enonic/xp-doc). Please consult the release document there.
-1. Update our web-pages so that it points to the current release.
 1. Write a release notification on our public boards.
 
