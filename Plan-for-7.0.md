@@ -2,6 +2,7 @@
 
 * Use PurpleJS as the core JS engine.
 * Remove all @Deprecated code.
+* Upgrade ES - decide on how to handle the "we dont support embedded ES anymore" - issue
 
 ## Breaking changes
 
