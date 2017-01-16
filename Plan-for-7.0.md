@@ -5,7 +5,7 @@
 
 ## Breaking changes
 
-...
+* Move js-library files from `/site/lib` to `/lib`.
 
 
 ## Wishes
