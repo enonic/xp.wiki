@@ -5,7 +5,7 @@
 
 ## Breaking changes
 
-...
+* Remove all @Deprecated code.
 
 
 ## Wishes
