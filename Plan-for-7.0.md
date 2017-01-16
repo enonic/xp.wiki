@@ -13,5 +13,6 @@
 
 ## Wishes
 * Accessibility improvements
-* Fix index layout: Version/Branch into separate indexes - needs rewrite
+* Fix index layout: Version/Branch into separate indexes - needs rewrite of diff-query (changelog?)
+* Upgrade process makeover - automatic data upgrade.
 
