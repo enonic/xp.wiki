@@ -8,6 +8,10 @@
 * Move js-library files from `/site/lib` to `/lib`.
 * Remove `/site` from require/resolve-search. This means that you will need to specify `/site/..` if the js-file is located there.
 
+* Make find*-content return id instead of full content
+** Also include possibility to return source fields both in node and content find*
 
 ## Wishes
 * Accessibility improvements
+* Fix index layout: Version/Branch into separate indexes - needs rewrite
+
