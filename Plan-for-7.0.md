@@ -19,4 +19,5 @@
 * Fix index layout: Version/Branch into separate indexes - needs rewrite of diff-query (changelog?)
 * Upgrade process makeover - automatic data upgrade.
 * Remove the branch parameter from JS libraries functions? (We now have context)
+* Part/layout/page usage stats (is part XXX in use on this site? where?)
 
