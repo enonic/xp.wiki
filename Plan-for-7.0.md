@@ -10,8 +10,8 @@
 * Fix path case-issues - make sure everything stored is case insensitive
 * Move js-library files from `/site/lib` to `/lib`.
 * Remove `/site` from require/resolve-search. This means that you will need to specify `/site/..` if the js-file is located there.
-
 * Make findX-content return id instead of full content (plus field)
+* Lower-case http-headers in controller requests
 
 
 ## Wishes
