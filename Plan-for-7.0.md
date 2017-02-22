@@ -1,3 +1,5 @@
+For the back-end, there is also this list: https://docs.google.com/spreadsheets/d/1YSaf9m1OHStn_GWISZul8qDFFzXqtJnzriyihWhoe6o/edit#gid=0
+
 ## Ideas
 
 * Use PurpleJS as the core JS engine.
