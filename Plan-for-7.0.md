@@ -14,7 +14,7 @@ For the back-end, there is also this list: https://docs.google.com/spreadsheets/
 * Remove `/site` from require/resolve-search. This means that you will need to specify `/site/..` if the js-file is located there.
 * Make findX-content return id instead of full content (plus field)
 * Lower-case http-headers in controller requests
-
+* Move `DescriptorKey` to `com.enonic.xp.descriptor`. This will break content-lib.
 
 ## Wishes
 * Accessibility improvements
