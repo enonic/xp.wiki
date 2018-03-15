@@ -11,7 +11,7 @@ Go trough the following procedures to release Enonic XP:
 1. Pull latest changes from remote (`git pull`)
 1. Build the code using the clean option (`./gradlew clean build`)
 1. Update `gradle.properties` with the release version
-1. Commit the changes with release message (`git commit -m "Released vX.X.X" -a`)
+1. Commit the changes with release message (`git commit -am "Released vX.X.X"`)
 1. Tag the release (`git tag vX.X.X`)
 1. Publish the artifacts to remote repository (`./gradlew clean build uploadArchives`)
 1. Update `gradle.properties` with next snapshot version
