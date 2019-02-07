@@ -25,7 +25,7 @@ Milestone and release candidate releases can use a simplified procedure.
 1. Switch to the master branch (`git checkout master`)
 1. Pull latest changes from remote (`git pull`)
 1. Tag the release (`git tag vX.X.X-[RC/M/B]Y`)
-1. Build release and publish to remote repository (`./gradlew -Pversion=X.X.X-[RC/M/B]Y clean build publish`)
+1. Build release and publish to remote repository (`./gradlew -Pversion=X.X.X-[RC/M/B]Y clean build uploadArchives`)  - (`publish` for 7.0 and apps.)
 1. Push the changes (with tags) to github (`git push origin master --tags`)
 
 # Update changelog for tag
