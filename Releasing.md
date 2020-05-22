@@ -7,7 +7,7 @@ Please consult our ISO documentation about the general procedures.
 Go trough the following procedures to release Enonic XP: 
 
 1. Make sure you do not have uncommitted code (`git status`)
-1. Switch to the master branch (`git checkout master`)
+1. Switch to the release branch (`git checkout <branch>`)
 1. Pull latest changes from remote (`git pull`)
 1. Build the code using the clean option (`./gradlew clean build`)
 1. Update `gradle.properties` with the release version
@@ -16,7 +16,8 @@ Go trough the following procedures to release Enonic XP:
 1. Publish the artifacts to remote repository (`./gradlew clean build uploadArchives --refresh-dependencies` / `publish`)
 1. Update `gradle.properties` with next snapshot version
 1. Commit the changes with next snapshot message (`git commit -am "Updated to next SNAPSHOT version"`)
-1. Push the changes (with tags) to github (`git push origin master --tags`)
+1. Push the changes (with tags) to github (`git push origin <branch> --tags`)
+1. Merge changes to master
 
 # Releasing a milestone or release candidate
 Milestone and release candidate releases can use a simplified procedure.
